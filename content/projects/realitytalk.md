@@ -1,8 +1,8 @@
 ---
 id: realitytalk
 name: RealityTalk
-description: Real-time Speech-driven Augmented Presentation for AR Live Storytelling
-title: 'RealityTalk: Real-time Speech-driven Augmented Presentation for AR Live Storytelling'
+description: Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling
+title: 'RealityTalk: Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling'
 authors:
   - Jian Liao
   - Adnan Karim

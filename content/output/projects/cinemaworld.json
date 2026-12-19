@@ -1,7 +1,7 @@
 {
   "id": "cinemaworld",
   "name": "CinemaWorld",
-  "description": "Generative Augmented Reality for Movie Augmentation",
+  "description": "Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation",
   "title": "CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation",
   "authors": [
     "Keiichi Ihara",

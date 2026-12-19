@@ -1,7 +1,7 @@
 ---
 id: video2mr
 name: Video2MR
-description: Generating Mixed Reality 3D Instructions from 2D Videos
+description: Automatically Generating Mixed Reality 3D Instructions by Augmenting Extracted Motion from 2D Videos
 title: 'Video2MR: Automatically Generating Mixed Reality 3D Instructions by Augmenting Extracted Motion from 2D Videos'
 authors:
   - Keiichi Ihara

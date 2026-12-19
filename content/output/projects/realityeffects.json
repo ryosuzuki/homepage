@@ -1,7 +1,7 @@
 {
   "id": "realityeffects",
   "name": "RealityEffects",
-  "description": "Object-Centric Annotations and Visual Effects for Volumetric Video",
+  "description": "Augmenting 3D Volumetric Videos with Object-Centric Annotation and Dynamic Visual Effects",
   "title": "RealityEffects: Augmenting 3D Volumetric Videos with Object-Centric Annotation and Dynamic Visual Effects",
   "authors": [
     "Jian Liao",

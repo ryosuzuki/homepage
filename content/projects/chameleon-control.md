@@ -10,7 +10,7 @@ authors:
 year: 2023
 booktitle: In Proceedings of the ACM CHI Conference on Human Factors in Computing Systems (CHI '23)
 publisher: ACM, New York, NY, USA
-doi: https://doi.org/10.1145/3544548.3581449
+doi: https://doi.org/10.1145/3544548.3581381
 conference:
   name: CHI 2023
   fullname: The ACM CHI Conference on Human Factors in Computing Systems (CHI 2023)
@@ -19,7 +19,7 @@ pdf: chi-2023-chameleon-control.pdf
 video: https://www.youtube.com/watch?v=VOe3fETd3sk
 embed: https://www.youtube.com/embed/VOe3fETd3sk
 arxiv: https://arxiv.org/abs/2302.11053
-acm-dl: https://dl.acm.org/doi/10.1145/3544548.3581449
+acm-dl: https://dl.acm.org/doi/10.1145/3544548.3581381
 pageCount: 13
 slideCount: 0
 ---

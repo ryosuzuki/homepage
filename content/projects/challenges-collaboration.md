@@ -1,7 +1,7 @@
 ---
 id: challenges-collaboration
 name: Visualization Collaboration Challenges
-description: Challenges in synchronous and remote collaboration around visualization
+description: Challenges in Synchronous & Remote Collaboration Around Visualization
 title: 'Challenges in Synchronous & Remote Collaboration Around Visualization'
 authors:
   - Matthew Brehmer

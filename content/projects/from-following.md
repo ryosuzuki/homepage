@@ -1,7 +1,7 @@
 ---
 id: from-following
 name: From Following to Understanding
-description: Reflective Prompts in AR-Guided Tasks for Deeper User Understanding
+description: Investigating the Role of Reflective Prompts in AR-Guided Tasks to Promote User Understanding
 title: 'From Following to Understanding: Investigating the Role of Reflective Prompts in AR-Guided Tasks to Promote User Understanding'
 authors:
   - Nandi Zhang
@@ -17,6 +17,7 @@ conference:
   fullname: The ACM CHI Conference on Human Factors in Computing Systems (CHI 2025)
   url: https://chi2025.acm.org/
 pdf: chi-2025-from-following.pdf
+pdfLabel: Preprint PDF
 video: https://www.youtube.com/watch?v=QH7lpkRQcs0
 embed: https://www.youtube.com/embed/QH7lpkRQcs0
 arxiv: https://arxiv.org/abs/2501.13258

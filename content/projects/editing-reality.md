@@ -1,7 +1,7 @@
 ---
 id: editing-reality
 name: Editing Reality
-description: In-situ co-creation with generative AI in mixed reality
+description: Designing In-Situ Co-Creation with Generative AI in Mixed Reality
 title: 'Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality'
 authors:
   - Suibi Che-Chuan Weng

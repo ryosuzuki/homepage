@@ -1,8 +1,8 @@
 ---
 id: pep
 name: PEP
-description: 3D Printed Electronic Papercrafts - An Integrated Approach for 3D Sculpting Paper-based Electronic Devices
-title: "PEP (3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-based Electronic Devices"
+description: '(3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-Based Electronic Devices'
+title: 'PEP (3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-Based Electronic Devices'
 authors:
   - Hyunjoo Oh
   - Tung D. Ta

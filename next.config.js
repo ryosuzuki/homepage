@@ -7,6 +7,10 @@ module.exports = withCSS({
   distDir: process.env.NEXT_DIST_DIR || '.next',
   exportPathMap: function () {
     const ids = [
+      'visionclaw',
+      'semantic-reality',
+      'spatial-life-of-tropes',
+      'self-projected-storytelling',
       'cinemaworld',
       'map2video',
       'carvid',

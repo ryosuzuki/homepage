@@ -504,7 +504,7 @@
       "year": 2023,
       "booktitle": "In Proceedings of the ACM CHI Conference on Human Factors in Computing Systems (CHI '23)",
       "publisher": "ACM, New York, NY, USA",
-      "doi": "https://doi.org/10.1145/3544548.3581449",
+      "doi": "https://doi.org/10.1145/3544548.3581381",
       "conference": {
         "name": "CHI 2023",
         "fullname": "The ACM CHI Conference on Human Factors in Computing Systems (CHI 2023)",
@@ -514,7 +514,7 @@
       "video": "https://www.youtube.com/watch?v=VOe3fETd3sk",
       "embed": "https://www.youtube.com/embed/VOe3fETd3sk",
       "arxiv": "https://arxiv.org/abs/2302.11053",
-      "acm-dl": "https://dl.acm.org/doi/10.1145/3544548.3581449",
+      "acm-dl": "https://dl.acm.org/doi/10.1145/3544548.3581381",
       "pageCount": 13,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -1264,7 +1264,7 @@
     "content/output/projects/challenges-collaboration.json": {
       "id": "challenges-collaboration",
       "name": "Visualization Collaboration Challenges",
-      "description": "Challenges in synchronous and remote collaboration around visualization",
+      "description": "Challenges in Synchronous & Remote Collaboration Around Visualization",
       "title": "Challenges in Synchronous & Remote Collaboration Around Visualization",
       "authors": [
         "Matthew Brehmer",
@@ -1387,7 +1387,7 @@
     "content/output/projects/cinemaworld.json": {
       "id": "cinemaworld",
       "name": "CinemaWorld",
-      "description": "Generative Augmented Reality for Movie Augmentation",
+      "description": "Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation",
       "title": "CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation",
       "authors": [
         "Keiichi Ihara",
@@ -1534,7 +1534,7 @@
     "content/output/projects/editing-reality.json": {
       "id": "editing-reality",
       "name": "Editing Reality",
-      "description": "In-situ co-creation with generative AI in mixed reality",
+      "description": "Designing In-Situ Co-Creation with Generative AI in Mixed Reality",
       "title": "Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality",
       "authors": [
         "Suibi Che-Chuan Weng",
@@ -1569,7 +1569,7 @@
     "content/output/projects/carvid.json": {
       "id": "carvid",
       "name": "CARVid",
-      "description": "Content-aware retargeting of videos with on-screen graphics",
+      "description": "Content-Aware Retargeting of Videos with On-Screen Graphics",
       "title": "CARVid: Content-Aware Retargeting of Videos with On-Screen Graphics",
       "authors": [
         "Aditya Gunturu",
@@ -1733,7 +1733,7 @@
     "content/output/projects/flux-marker.json": {
       "id": "flux-marker",
       "name": "FluxMarker",
-      "description": "Enhancing Tactile Graphics with Dynamic Tactile Markers for Blind People",
+      "description": "Enhancing Tactile Graphics with Dynamic Tactile Markers",
       "title": "FluxMarker: Enhancing Tactile Graphics with Dynamic Tactile Markers",
       "authors": [
         "Ryo Suzuki",
@@ -1788,8 +1788,8 @@
         "url": "http://uist.acm.org/uist2022"
       },
       "external": "https://hcie.csail.mit.edu/research/mixels/mixels.html",
-      "doi": "https://doi.org/10.1145/3526114.3558654",
-      "acm-dl": "https://dl.acm.org/doi/10.1145/3526114.3558654",
+      "doi": "https://doi.org/10.1145/3526113.3545698",
+      "acm-dl": "https://dl.acm.org/doi/10.1145/3526113.3545698",
       "dir": "content/output/projects",
       "base": "mixels.json",
       "ext": ".json",
@@ -1799,7 +1799,7 @@
     "content/output/projects/map2video.json": {
       "id": "map2video",
       "name": "Map2Video",
-      "description": "Guiding real-world-grounded AI video generation",
+      "description": "Guiding Real-World-Grounded AI Video Generation",
       "title": "Map2Video: Guiding Real-World-Grounded AI Video Generation",
       "authors": [
         "Hye-Young Jo",
@@ -1926,8 +1926,8 @@
     "content/output/projects/pep.json": {
       "id": "pep",
       "name": "PEP",
-      "description": "3D Printed Electronic Papercrafts - An Integrated Approach for 3D Sculpting Paper-based Electronic Devices",
-      "title": "PEP (3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-based Electronic Devices",
+      "description": "(3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-Based Electronic Devices",
+      "title": "PEP (3D Printed Electronic Papercrafts): An Integrated Approach for 3D Sculpting Paper-Based Electronic Devices",
       "authors": [
         "Hyunjoo Oh",
         "Tung D. Ta",
@@ -1962,8 +1962,8 @@
     "content/output/projects/realitytalk.json": {
       "id": "realitytalk",
       "name": "RealityTalk",
-      "description": "Real-time Speech-driven Augmented Presentation for AR Live Storytelling",
-      "title": "RealityTalk: Real-time Speech-driven Augmented Presentation for AR Live Storytelling",
+      "description": "Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling",
+      "title": "RealityTalk: Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling",
       "authors": [
         "Jian Liao",
         "Adnan Karim",
@@ -2076,7 +2076,7 @@
       "year": 2023,
       "booktitle": "In Proceedings of the 2023 ACM Designing Interactive Systems Conference (DIS '23)",
       "publisher": "ACM, New York, NY, USA",
-      "doi": "https://doi.org/10.1145/3526113.3545626",
+      "doi": "https://doi.org/10.1145/3563657.3596037",
       "conference": {
         "name": "DIS 2023",
         "fullname": "The ACM Designing Interactive Systems Conference (DIS 2023)",
@@ -2097,7 +2097,7 @@
     "content/output/projects/selective-self-assembly.json": {
       "id": "selective-self-assembly",
       "name": "Selective Self-Assembly",
-      "description": "Selective Self-Assembly using Re-Programmable Magnetic Pixels",
+      "description": "using Re-Programmable Magnetic Pixels",
       "title": "Selective Self-Assembly using Re-Programmable Magnetic Pixels",
       "authors": [
         "Martin Nisser",
@@ -2232,7 +2232,7 @@
     "content/output/projects/realitysummary.json": {
       "id": "realitysummary",
       "name": "RealitySummary",
-      "description": "On-Demand Mixed Reality Text Summarization and Question Answering",
+      "description": "Exploring On-Demand Mixed Reality Text Summarization and Question Answering using Large Language Models",
       "title": "RealitySummary: Exploring On-Demand Mixed Reality Text Summarization and Question Answering using Large Language Models",
       "authors": [
         "Aditya Gunturu",
@@ -2478,7 +2478,7 @@
     "content/output/projects/tingletouch.json": {
       "id": "tingletouch",
       "name": "TingleTouch",
-      "description": "Touch guidance through electrical stimulation in resistance training",
+      "description": "Touch Guidance through Electrical Stimulation in Resistance Training",
       "title": "TingleTouch: Touch Guidance through Electrical Stimulation in Resistance Training",
       "authors": [
         "Dong-Uk Kim",
@@ -2718,8 +2718,8 @@
     "content/output/projects/trace-diff.json": {
       "id": "trace-diff",
       "name": "TraceDiff",
-      "description": "Debugging Unexpected Code Behavior Using Trace Divergences",
-      "title": "TraceDiff: Debugging Unexpected Code Behavior Using Trace Divergences",
+      "description": "Debugging unexpected code behavior using trace divergences",
+      "title": "TraceDiff: Debugging unexpected code behavior using trace divergences",
       "authors": [
         "Ryo Suzuki",
         "Gustavo Soares",
@@ -2924,7 +2924,7 @@
     "content/output/projects/video2mr.json": {
       "id": "video2mr",
       "name": "Video2MR",
-      "description": "Generating Mixed Reality 3D Instructions from 2D Videos",
+      "description": "Automatically Generating Mixed Reality 3D Instructions by Augmenting Extracted Motion from 2D Videos",
       "title": "Video2MR: Automatically Generating Mixed Reality 3D Instructions by Augmenting Extracted Motion from 2D Videos",
       "authors": [
         "Keiichi Ihara",
@@ -2999,7 +2999,7 @@
     "content/output/projects/from-following.json": {
       "id": "from-following",
       "name": "From Following to Understanding",
-      "description": "Reflective Prompts in AR-Guided Tasks for Deeper User Understanding",
+      "description": "Investigating the Role of Reflective Prompts in AR-Guided Tasks to Promote User Understanding",
       "title": "From Following to Understanding: Investigating the Role of Reflective Prompts in AR-Guided Tasks to Promote User Understanding",
       "authors": [
         "Nandi Zhang",
@@ -3027,12 +3027,13 @@
       "base": "from-following.json",
       "ext": ".json",
       "sourceBase": "from-following.md",
-      "sourceExt": ".md"
+      "sourceExt": ".md",
+      "pdfLabel": "Preprint PDF"
     },
     "content/output/projects/insitutale.json": {
       "id": "insitutale",
       "name": "InSituTale",
-      "description": "Augmented Data Storytelling through Physical Object Manipulation",
+      "description": "Enhancing Augmented Data Storytelling with Physical Objects",
       "title": "InSituTale: Enhancing Augmented Data Storytelling with Physical Objects",
       "authors": [
         "Kentaro Takahira",
@@ -3067,7 +3068,7 @@
     "content/output/projects/designmemo.json": {
       "id": "designmemo",
       "name": "DesignMemo",
-      "description": "Discussion-Aware Design Rationale Tracking for Remote Collaboration",
+      "description": "Integrating Discussion Context into Online Collaboration with Enhanced Design Rationale Tracking",
       "title": "DesignMemo: Integrating Discussion Context into Online Collaboration with Enhanced Design Rationale Tracking",
       "authors": [
         "Boyu Li",
@@ -3102,7 +3103,7 @@
     "content/output/projects/pantographhaptics.json": {
       "id": "pantographhaptics",
       "name": "PantographHaptics",
-      "description": "Passive Body-Scale VR Haptics using Pantograph Mechanisms",
+      "description": "A Technique for Large-Surface Passive Haptic Interactions using Pantograph Mechanisms",
       "title": "PantographHaptics: A Technique for Large-Surface Passive Haptic Interactions using Pantograph Mechanisms",
       "authors": [
         "Marcus K. E. Friedel",
@@ -3133,9 +3134,9 @@
     },
     "content/output/projects/programmable-reality.json": {
       "id": "programmable-reality",
-      "name": "Programmable Reality",
-      "description": "AR and AI for Computationally Manipulating the Physical World",
-      "title": "Programmable Reality",
+      "name": "Programmable reality",
+      "description": "",
+      "title": "Programmable reality",
       "authors": [
         "Ryo Suzuki",
         "Parastoo Abtahi",
@@ -3168,7 +3169,7 @@
     "content/output/projects/realityeffects.json": {
       "id": "realityeffects",
       "name": "RealityEffects",
-      "description": "Object-Centric Annotations and Visual Effects for Volumetric Video",
+      "description": "Augmenting 3D Volumetric Videos with Object-Centric Annotation and Dynamic Visual Effects",
       "title": "RealityEffects: Augmenting 3D Volumetric Videos with Object-Centric Annotation and Dynamic Visual Effects",
       "authors": [
         "Jian Liao",
@@ -3197,6 +3198,129 @@
       "base": "realityeffects.json",
       "ext": ".json",
       "sourceBase": "realityeffects.md",
+      "sourceExt": ".md"
+    },
+    "content/output/projects/visionclaw.json": {
+      "id": "visionclaw",
+      "name": "VisionClaw",
+      "description": "Always-On AI Agents Through Smart Glasses",
+      "title": "VisionClaw: Always-On AI Agents Through Smart Glasses",
+      "authors": [
+        "Xiaoan Liu",
+        "DaeHo Lee",
+        "Eric J Gonzalez",
+        "Mar Gonzalez-Franco",
+        "Ryo Suzuki"
+      ],
+      "year": 2027,
+      "booktitle": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+      "publisher": "ACM",
+      "conference": {
+        "name": "CHI 2027",
+        "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
+        "url": "https://chi2027.acm.org/"
+      },
+      "video": "/static/video/visionclaw.mp4",
+      "pageCount": 0,
+      "slideCount": 0,
+      "dir": "content/output/projects",
+      "base": "visionclaw.json",
+      "ext": ".json",
+      "sourceBase": "visionclaw.md",
+      "sourceExt": ".md"
+    },
+    "content/output/projects/semantic-reality.json": {
+      "id": "semantic-reality",
+      "name": "Semantic Reality",
+      "description": "Selection as Intent for Multi-Object AR+AI Interaction",
+      "title": "Semantic Reality: Selection as Intent for Multi-Object AR+AI Interaction",
+      "authors": [
+        "Xiaoan Liu",
+        "Eric J Gonzalez",
+        "Nels Numan",
+        "Andrea Colaco",
+        "Lucy Abramyan",
+        "Chen Zhu-Tian",
+        "Ryo Suzuki",
+        "Mar Gonzalez-Franco"
+      ],
+      "year": 2027,
+      "booktitle": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+      "publisher": "ACM",
+      "conference": {
+        "name": "CHI 2027",
+        "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
+        "url": "https://chi2027.acm.org/"
+      },
+      "video": "/static/video/semantic-reality.mp4",
+      "pageCount": 0,
+      "slideCount": 0,
+      "dir": "content/output/projects",
+      "base": "semantic-reality.json",
+      "ext": ".json",
+      "sourceBase": "semantic-reality.md",
+      "sourceExt": ".md"
+    },
+    "content/output/projects/spatial-life-of-tropes.json": {
+      "id": "spatial-life-of-tropes",
+      "name": "Spatial Life of Tropes",
+      "description": "Embodying Narrative Meaning with Everyday Objects in Mixed Reality",
+      "title": "Spatial Life of Tropes: Embodying Narrative Meaning with Everyday Objects in Mixed Reality",
+      "authors": [
+        "ChungHa Lee",
+        "JuChan Seo",
+        "DaeHo Lee",
+        "Ada Yi Zhao",
+        "Ryo Suzuki",
+        "Jin-Hyuk Hong"
+      ],
+      "year": 2027,
+      "booktitle": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+      "publisher": "ACM",
+      "conference": {
+        "name": "CHI 2027",
+        "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
+        "url": "https://chi2027.acm.org/"
+      },
+      "video": "/static/video/spatial-life-of-tropes.mp4",
+      "pageCount": 0,
+      "slideCount": 0,
+      "dir": "content/output/projects",
+      "base": "spatial-life-of-tropes.json",
+      "ext": ".json",
+      "sourceBase": "spatial-life-of-tropes.md",
+      "sourceExt": ".md"
+    },
+    "content/output/projects/self-projected-storytelling.json": {
+      "id": "self-projected-storytelling",
+      "name": "Self-Projected Storytelling",
+      "description": "with Generative Video in Disaster Memorial Settings",
+      "title": "Self-Projected Storytelling with Generative Video in Disaster Memorial Settings",
+      "authors": [
+        "Keiichi Ihara",
+        "Shinya Fujimoto",
+        "Jin Abe",
+        "Masaharu Nakagawa",
+        "Yo Fukushima",
+        "Shinichi Kuriyama",
+        "Ryo Suzuki",
+        "Shunichi Kasahara"
+      ],
+      "year": 2027,
+      "booktitle": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+      "publisher": "ACM",
+      "conference": {
+        "name": "CHI 2027",
+        "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
+        "url": "https://chi2027.acm.org/"
+      },
+      "video": "/static/video/self-projected-storytelling.mp4",
+      "pageCount": 0,
+      "slideCount": 0,
+      "dir": "content/output/projects",
+      "base": "self-projected-storytelling.json",
+      "ext": ".json",
+      "sourceBase": "self-projected-storytelling.md",
       "sourceExt": ".md"
     }
   },
@@ -3246,15 +3370,19 @@
     "content/projects/robovisar.md",
     "content/projects/roomshift.md",
     "content/projects/selective-self-assembly.md",
+    "content/projects/self-projected-storytelling.md",
+    "content/projects/semantic-reality.md",
     "content/projects/shape-it.md",
     "content/projects/shapebots.md",
     "content/projects/sketched-reality.md",
+    "content/projects/spatial-life-of-tropes.md",
     "content/projects/tabby.md",
     "content/projects/teachable-reality.md",
     "content/projects/thermopixels.md",
     "content/projects/tingletouch.md",
     "content/projects/trace-diff.md",
     "content/projects/video2mr.md",
+    "content/projects/visionclaw.md",
     "content/publications.yaml",
     "content/students.yaml"
   ]

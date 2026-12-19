@@ -1,7 +1,7 @@
 ---
 id: tingletouch
 name: TingleTouch
-description: Touch guidance through electrical stimulation in resistance training
+description: Touch Guidance through Electrical Stimulation in Resistance Training
 title: 'TingleTouch: Touch Guidance through Electrical Stimulation in Resistance Training'
 authors:
   - Dong-Uk Kim

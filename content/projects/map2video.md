@@ -1,7 +1,7 @@
 ---
 id: map2video
 name: Map2Video
-description: Guiding real-world-grounded AI video generation
+description: Guiding Real-World-Grounded AI Video Generation
 title: 'Map2Video: Guiding Real-World-Grounded AI Video Generation'
 authors:
   - Hye-Young Jo

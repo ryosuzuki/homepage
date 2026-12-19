@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start",
     "start:routes": "node server.js",
-    "verify": "node scripts/verify-site.js",
+    "verify": "npm run verify:publications && node scripts/verify-site.js",
+    "verify:publications": "node scripts/verify-publications.js",
+    "predeploy": "npm run verify:publications -- --online",
     "export": "next export",
     "deploy": "rm -rf node_modules/.cache && next build && next export && echo ryosuzuki.org > out/CNAME && touch out/.nojekyll && node scripts/create-deploy-tree.js && rsync -a --delete --exclude .git --exclude .gitignore deploy-out/ ../gh-pages/ && cd ../gh-pages && git add -A && git commit -m 'Update' && git push origin master && cd ../homepage",
     "push": "git subtree push --prefix out origin gh-pages",
@@ -31,6 +33,8 @@
     "sharp": "^0.29.1"
   },
   "devDependencies": {
+    "he": "^1.1.1",
+    "js-yaml": "^3.13.1",
     "processmd": "^4.2.1"
   }
 }

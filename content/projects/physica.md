@@ -10,7 +10,7 @@ authors:
 year: 2023
 booktitle: In Proceedings of the 2023 ACM Designing Interactive Systems Conference (DIS '23)
 publisher: ACM, New York, NY, USA
-doi: https://doi.org/10.1145/3526113.3545626
+doi: https://doi.org/10.1145/3563657.3596037
 conference:
   name: DIS 2023
   fullname: The ACM Designing Interactive Systems Conference (DIS 2023)

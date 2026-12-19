@@ -48,13 +48,13 @@ class Project extends React.Component {
                 <b>{ project.conference.fullname }</b>
               </a>
             </p>
-            <p className="meta">
+            <p className="meta" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', rowGap: '6px' }}>
               Links: &nbsp;
               { project.pdf && <a className="ui inverted secondary button" href={ '/static/publications/' + project.pdf } target="_blank" style={{ marginRight: '5px' }}>
                 <b>
                 <i className="far fa-file-pdf" />
                 &nbsp;&nbsp;
-                PDF
+                { project.pdfLabel || 'PDF' }
                 </b>
               </a> }
               { project.poster && <a className="ui inverted secondary button" href={ '/static/publications/' + project.poster } target="_blank" style={{ marginRight: '5px' }}>

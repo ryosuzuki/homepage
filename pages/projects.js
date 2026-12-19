@@ -1,8 +1,12 @@
 import React from 'react'
 import ReactMarkdown from 'react-markdown'
-import summary from '../content/output/summary.json'
+import paperSubtitle from '../lib/paper-subtitle'
 
 const ids = [
+  'visionclaw',
+  'semantic-reality',
+  'spatial-life-of-tropes',
+  'self-projected-storytelling',
   'cinemaworld',
   'map2video',
   'carvid',
@@ -64,6 +68,10 @@ for (let id of ids) {
 }
 
 const projectsWithLocalVideo = new Set([
+  'visionclaw',
+  'semantic-reality',
+  'spatial-life-of-tropes',
+  'self-projected-storytelling',
   'cinemaworld', 'editing-reality', 'humanoidturk', 'map2video', 'tingletouch',
   'designmemo', 'from-following', 'insitutale', 'pantographhaptics',
   'realityeffects', 'mapstory', 'guided-reality', 'realitysummary', 'video2mr',
@@ -185,6 +193,7 @@ class Projects extends React.Component {
       <div id="projects" >
         <h1>Full Papers</h1>
         { projects.map((project) => {
+          const subtitle = paperSubtitle(project)
           let link = `/${ project.id }`
           if (project.external) {
             link = project.external
@@ -214,9 +223,9 @@ class Projects extends React.Component {
                     <span className="ui teal large label" style={{ display: ['morphio'].includes(project.id) ? 'inline-block' : 'none' }}>Best Paper Award</span>
                     <span className="ui teal large label" style={{ display: ['realitysketch'].includes(project.id) ? 'inline-block' : 'none' }}>Honorable Mention Award</span>
                   </h1>
-                  <h2 style={{ margin: '5px 0' }}>
-                    { project.description }
-                  </h2>
+                  { subtitle && <h2 style={{ margin: '5px 0' }}>
+                    { subtitle }
+                  </h2> }
                 </a>
                 <p>
                   {

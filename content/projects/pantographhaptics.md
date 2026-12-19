@@ -1,7 +1,7 @@
 ---
 id: pantographhaptics
 name: PantographHaptics
-description: Passive Body-Scale VR Haptics using Pantograph Mechanisms
+description: A Technique for Large-Surface Passive Haptic Interactions using Pantograph Mechanisms
 title: 'PantographHaptics: A Technique for Large-Surface Passive Haptic Interactions using Pantograph Mechanisms'
 authors:
   - Marcus K. E. Friedel

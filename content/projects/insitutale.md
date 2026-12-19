@@ -1,7 +1,7 @@
 ---
 id: insitutale
 name: InSituTale
-description: Augmented Data Storytelling through Physical Object Manipulation
+description: Enhancing Augmented Data Storytelling with Physical Objects
 title: 'InSituTale: Enhancing Augmented Data Storytelling with Physical Objects'
 authors:
   - Kentaro Takahira

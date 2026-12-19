@@ -1,7 +1,7 @@
 ---
 id: designmemo
 name: DesignMemo
-description: Discussion-Aware Design Rationale Tracking for Remote Collaboration
+description: Integrating Discussion Context into Online Collaboration with Enhanced Design Rationale Tracking
 title: 'DesignMemo: Integrating Discussion Context into Online Collaboration with Enhanced Design Rationale Tracking'
 authors:
   - Boyu Li

@@ -11,49 +11,64 @@ npm run watch
 ```
 
 
-To deploy
+## Full Papers: adding or correcting a publication
+
+**A paper title is a citation, not a summary.** Keep the same title in Full Papers,
+the detail heading, browser title, and citation. Never shorten, rewrite, translate,
+or add a subtitle to fit a row. Let it wrap. Put explanations in the abstract.
+
+1. Verify the final title, ordered authors, venue, year and version against the
+   publisher's full-paper record (Crossref or DataCite), including the subtitle.
+   Before publication use the latest accepted author record and decision notice,
+   not a previous submission, video title, preprint or search snippet. Keep
+   unpublished manuscripts, notices, reviews and private links out of Git.
+2. In `content/projects/<id>.md`, set `title` verbatim, preserving case,
+   punctuation and acronyms. Use the project name for `name`. The homepage
+   derives line two from `title` using `lib/paper-subtitle.js`. If retaining
+   `description`, it must equal that exact line:
+   - `Name: Full Subtitle` → `Full Subtitle`; `Name with Examples` → `with Examples`.
+   - If the name is the title, omit the second line. If the project label is
+     separate, show the full title below it. Never invent a subtitle.
+3. Open each DOI and publisher button. Match title, authors, venue and paper
+   type, not merely the HTTP status. A related demo, companion paper or another
+   paper by the same authors is not the full paper. Check external rows too.
+   Use `https://doi.org/...` for `doi`. Leave unverified links out. Inspect the
+   PDF's first page and DOI; mark an author preprint with `pdfLabel: Preprint PDF`.
+   Do not edit a paper or present an old draft as the published PDF.
+4. For new entries, register the ID in `pages/projects.js` and `next.config.js`.
+   For local previews include the ID in `projectsWithLocalVideo`, and supply
+   `static/video/<id>.mp4` and `static/posters/<id>.jpg`. Preserve existing URLs.
+5. Run `npm run build:content`. Review the Markdown, generated project JSON and
+   `content/output/summary.json` together. Exclude unrelated generator churn,
+   especially unrelated video, poster and people changes.
+
+### Publication checks and deployment
+
+Use Node 18+ with the existing lockfile. From the source checkout:
 
 ```sh
-npm run deploy
-npm run push
+node --test scripts/verify-publications.test.js
+npm run verify:publications
+npm run verify:publications -- --online
+NODE_OPTIONS=--openssl-legacy-provider npm run build
+PORT=3010 NODE_ENV=production NODE_OPTIONS=--openssl-legacy-provider node server.js
+# In another terminal:
+BASE_URL=http://127.0.0.1:3010 npm run verify
 ```
 
-```sh
-git fetch origin
-git reset --hard origin/master
-```
+The local check rejects paraphrased descriptions, stale generated fields, duplicate
+DOIs and conflicting DOI-based ACM links. The online check also verifies the title
+of each configured DOI with Crossref or DataCite. It runs automatically before
+`npm run deploy`. A registry outage is not a pass. Resolve any mismatch against
+the primary record. Papers without DOIs, non-DOI links, PDF versions and authors
+still need manual verification.
 
-
-To add a new project
-
-add new project id in `next.config.js`
-
-```
-const ids = [
-  '[new-project]'
-  'roomshift',
-  'lift-tiles',
-  'shapebots',
-  ...
-]
-```
-
-
-## Test
-
-make sure to git pull before working on
-
-```
-cd ../gh-pages
-git pull origin master
-```
-
-
-
-```
-cp -rf out/* ../gh-pages
-```
-
+Check desktop and 390 px mobile views of each changed row and detail page,
+including wraps, buttons, posters and playback. Before an approved deployment,
+fetch both remotes and check both source and sibling `../gh-pages` worktrees.
+The deploy script replaces the generated site and pushes the sibling repository;
+never run it with unrelated work present. Verify the Pages build for the exact
+commit, then fetch the live homepage, detail URLs and media with fresh requests.
 
 ## Change Log for gh-pages
 
