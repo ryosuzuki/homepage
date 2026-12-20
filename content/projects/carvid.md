@@ -16,6 +16,8 @@ conference:
   fullname: ACM Symposium on User Interface Software and Technology 2026
   url: https://uist.acm.org/2026/
 pdf: uist-2026-carvid.pdf
+short-video: https://www.youtube.com/watch?v=-vSGiWRHiLo
+video: https://www.youtube.com/watch?v=Ui6jYI-6fR0
 pageCount: 0
 slideCount: 0
 ---

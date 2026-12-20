@@ -18,6 +18,7 @@ conference:
   fullname: The ACM CHI Conference on Human Factors in Computing Systems (CHI 2023)
   url: https://chi2023.acm.org/
 pdf: chi-2023-teachable-reality.pdf
+talk: https://www.youtube.com/watch?v=DraXFiuADJM
 video: https://www.youtube.com/watch?v=JssiyfrhIJw
 embed: https://www.youtube.com/embed/JssiyfrhIJw
 arxiv: https://arxiv.org/abs/2302.11046

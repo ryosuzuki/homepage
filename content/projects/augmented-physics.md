@@ -19,6 +19,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2024)
   url: http://uist.acm.org/uist2024
 pdf: uist-2024-augmented-physics.pdf
+talk: https://www.youtube.com/watch?v=FxF4fP1pPGI
 video: https://www.youtube.com/watch?v=HUgYeA3BKfk
 embed: https://www.youtube.com/embed/HUgYeA3BKfk
 arxiv: https://arxiv.org/abs/2405.18614

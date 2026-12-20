@@ -19,6 +19,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2025)
   url: https://uist.acm.org/2025/
 pdf: uist-2025-insitutale.pdf
+talk: https://www.youtube.com/watch?v=8lB6EnVPMeY
 video: https://www.youtube.com/watch?v=Wn-sOu-sK60
 embed: https://www.youtube.com/embed/Wn-sOu-sK60
 arxiv: https://arxiv.org/abs/2507.21411

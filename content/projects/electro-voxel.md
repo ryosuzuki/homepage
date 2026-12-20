@@ -15,4 +15,5 @@ conference:
   fullname: International Conference on Robotics and Automation (ICRA 2022)
   url: https://www.icra2022.org/
 external: https://hcie.csail.mit.edu/research/Electrovoxel/electrovoxel.html
+video: https://www.youtube.com/watch?v=P_s28h0J7RA
 ---

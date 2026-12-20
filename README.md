@@ -138,6 +138,26 @@ Then, you can get the resized paper images
 
 ## Prepare for the Videos
 
+The homepage cover opens the video; the paper title still opens the project.
+Keep the lazy, muted list player separate from the video a visitor chooses to watch.
+
+- For a newly accepted paper without a public video, use a web copy of the
+  latest author-approved **full** video in `static/video/full/<id>.mp4` as
+  `video`. Preserve sound and the entire timeline. Check the frame count, audio,
+  duration, fast start, playback and seeking. The muted 360p list copy at
+  `static/video/<id>.mp4` is **never** the Video link. Keep private sources out of Git.
+- For older work use verified YouTube watch links. Look for the Programmable
+  Reality Lab full version, ACM SIGCHI, then other official author/publisher
+  copies. Check the actual video ID, title, authors, channel, playability and
+  duration; a project page can call a 30-second teaser the full video.
+  Do not use a general lab reel or a different paper with a similar name.
+- Put a full demo in `video` and a separate paper presentation in `talk`.
+  If the talk is the only long video, use it for `video`. Use `short-video`
+  for an official 30-second fallback, not a second copy of the Video link.
+  Keep a longer non-YouTube version on the detail page if available. If no
+  exact match is verified, leave the link unset. Check both the cover and
+  detail links after export, including projects with external title links.
+
 Keep the authoritative source outside this repository. Create a muted web-preview derivative locally with ffmpeg; do not upload private or unpublished source video to third-party compression sites.
 
 ```sh

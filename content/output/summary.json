@@ -22,7 +22,7 @@
         "url": "https://chi2016.acm.org/wp/"
       },
       "pdf": "chi-2016-atelier.pdf",
-      "video": "https://www.youtube.com/watch?v=tBojZejtFQo",
+      "short-video": "https://www.youtube.com/watch?v=tBojZejtFQo",
       "embed": "https://www.youtube.com/embed/tBojZejtFQo",
       "slide": "chi-2016-atelier-slide.pdf",
       "acm-dl": "http://dl.acm.org/citation.cfm?id=2858121",
@@ -445,6 +445,7 @@
         "url": "https://chi2022.acm.org/"
       },
       "external": "https://ilab.ucalgary.ca/ar-and-robotics/",
+      "video": "https://www.youtube.com/watch?v=MvOWxQC_4uQ",
       "dir": "content/output/projects",
       "base": "ar-and-robotics.json",
       "ext": ".json",
@@ -1306,6 +1307,7 @@
         "url": "https://chi2026.acm.org/"
       },
       "pdf": "chi-2026-collaboration-challenges.pdf",
+      "video": "https://www.youtube.com/watch?v=TLmPwZgnmms",
       "arxiv": "https://arxiv.org/abs/2603.05871",
       "acm-dl": "https://doi.org/10.1145/3772318.3791117",
       "doi": "https://doi.org/10.1145/3772318.3791117",
@@ -1340,6 +1342,7 @@
         "url": "http://uist.acm.org/uist2024"
       },
       "pdf": "uist-2024-augmented-physics.pdf",
+      "talk": "https://www.youtube.com/watch?v=FxF4fP1pPGI",
       "video": "https://www.youtube.com/watch?v=HUgYeA3BKfk",
       "embed": "https://www.youtube.com/embed/HUgYeA3BKfk",
       "arxiv": "https://arxiv.org/abs/2405.18614",
@@ -1378,6 +1381,7 @@
         "url": "https://www.icra2022.org/"
       },
       "external": "https://hcie.csail.mit.edu/research/Electrovoxel/electrovoxel.html",
+      "video": "https://www.youtube.com/watch?v=P_s28h0J7RA",
       "dir": "content/output/projects",
       "base": "electro-voxel.json",
       "ext": ".json",
@@ -1405,6 +1409,7 @@
         "url": "https://uist.acm.org/2026/"
       },
       "pdf": "arxiv-2026-cinemaworld.pdf",
+      "talk": "https://www.youtube.com/watch?v=Xh58BJ1Cze4",
       "arxiv": "https://arxiv.org/abs/2603.08060",
       "video": "/static/video/cinemaworld.mp4",
       "pageCount": 0,
@@ -1434,6 +1439,8 @@
         "url": "https://chi2024.acm.org/"
       },
       "pdf": "chi-2024-collagevis.pdf",
+      "talk": "https://www.youtube.com/watch?v=O7HOeM7HABE",
+      "video": "https://www.youtube.com/watch?v=RvCD7WcbGsA",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -1523,6 +1530,7 @@
         "url": "https://chi2024.acm.org/"
       },
       "pdf": "chi-2024-infltablebots.pdf",
+      "talk": "https://www.youtube.com/watch?v=Nc-EtTjlSGM",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -1586,6 +1594,8 @@
         "url": "https://uist.acm.org/2026/"
       },
       "pdf": "uist-2026-carvid.pdf",
+      "short-video": "https://www.youtube.com/watch?v=-vSGiWRHiLo",
+      "video": "https://www.youtube.com/watch?v=Ui6jYI-6fR0",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -1615,7 +1625,8 @@
         "url": "https://uist.acm.org/2025/"
       },
       "pdf": "uist-2025-guided-reality.pdf",
-      "video": "https://www.youtube.com/watch?v=-2JnwxWvZkY",
+      "short-video": "https://www.youtube.com/watch?v=-2JnwxWvZkY",
+      "video": "https://www.youtube.com/watch?v=n6jMzQ6Z2Ic",
       "arxiv": "https://arxiv.org/abs/2508.03547",
       "acm-dl": "https://dl.acm.org/doi/10.1145/3746059.3747784",
       "pageCount": 0,
@@ -1650,6 +1661,7 @@
         "url": "https://uist.acm.org/2025/"
       },
       "pdf": "uist-2025-mapstory.pdf",
+      "talk": "https://www.youtube.com/watch?v=Bw_dY4of_lA",
       "video": "https://www.youtube.com/watch?v=sOsJ9f0otFY",
       "embed": "https://www.youtube.com/embed/sOsJ9f0otFY",
       "arxiv": "https://arxiv.org/abs/2505.21966",
@@ -1788,6 +1800,7 @@
         "url": "http://uist.acm.org/uist2022"
       },
       "external": "https://hcie.csail.mit.edu/research/mixels/mixels.html",
+      "video": "https://www.youtube.com/watch?v=6SvFCQkVFtw",
       "doi": "https://doi.org/10.1145/3526113.3545698",
       "acm-dl": "https://dl.acm.org/doi/10.1145/3526113.3545698",
       "dir": "content/output/projects",
@@ -1818,6 +1831,7 @@
         "url": "https://uist.acm.org/2026/"
       },
       "pdf": "uist-2026-map2video.pdf",
+      "talk": "https://www.youtube.com/watch?v=C_Rd4wP9Wx8",
       "video": "/static/video/map2video.mp4",
       "pageCount": 0,
       "slideCount": 0,
@@ -2048,6 +2062,7 @@
         "url": "http://uist.acm.org/uist2021"
       },
       "pdf": "uist-2021-hapticbots.pdf",
+      "talk": "https://www.youtube.com/watch?v=cFq5JNtXSKo",
       "slide": "uist-2021-hapticbots-slide.pdf",
       "acm-dl": "https://doi.org/10.1145/3472749.3474821",
       "video": "https://www.youtube.com/watch?v=s5NVJMYhfjk",
@@ -2115,6 +2130,7 @@
         "url": "https://iros2022.org/"
       },
       "external": "https://hcie.csail.mit.edu/research/selective/selective.html",
+      "video": "https://www.youtube.com/watch?v=HK9_ynH6A6w",
       "dir": "content/output/projects",
       "base": "selective-self-assembly.json",
       "ext": ".json",
@@ -2287,6 +2303,7 @@
         "url": "http://uist.acm.org/uist2024"
       },
       "pdf": "uist-2024-shape-it.pdf",
+      "talk": "https://www.youtube.com/watch?v=G6TmpapPAKg",
       "video": "https://www.youtube.com/watch?v=2NxzOBc7AdQ",
       "embed": "https://www.youtube.com/embed/2NxzOBc7AdQ",
       "acm-dl": "https://doi.org/10.1145/3654777.3676348",
@@ -2356,6 +2373,7 @@
         "url": "https://uist.acm.org/uist2020/"
       },
       "pdf": "uist-2020-realitysketch.pdf",
+      "talk": "https://www.youtube.com/watch?v=o4WCgwbNYwo",
       "video": "https://www.youtube.com/watch?v=L0p-BNU9rXU",
       "embed": "https://www.youtube.com/embed/L0p-BNU9rXU",
       "arxiv": "https://arxiv.org/abs/2008.08688",
@@ -2497,7 +2515,7 @@
         "url": "https://chi2026.acm.org/"
       },
       "pdf": "chi-2026-tingletouch.pdf",
-      "video": "/static/video/tingletouch.mp4",
+      "video": "https://www.youtube.com/watch?v=yZm9aFTJ3pE",
       "acm-dl": "https://doi.org/10.1145/3772318.3791646",
       "doi": "https://doi.org/10.1145/3772318.3791646",
       "pageCount": 0,
@@ -2528,6 +2546,7 @@
         "url": "https://chi2024.acm.org/"
       },
       "pdf": "chi-2024-thermopixels.pdf",
+      "talk": "https://www.youtube.com/watch?v=JhytbkLRdpw",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -2703,6 +2722,7 @@
         "url": "https://chi2023.acm.org/"
       },
       "pdf": "chi-2023-teachable-reality.pdf",
+      "talk": "https://www.youtube.com/watch?v=DraXFiuADJM",
       "video": "https://www.youtube.com/watch?v=JssiyfrhIJw",
       "embed": "https://www.youtube.com/embed/JssiyfrhIJw",
       "arxiv": "https://arxiv.org/abs/2302.11046",
@@ -2980,6 +3000,7 @@
         "url": "http://uist.acm.org/uist2019"
       },
       "pdf": "uist-2019-shapebots.pdf",
+      "talk": "https://www.youtube.com/watch?v=2QCEZ7Okzyw",
       "slide": "uist-2019-shapebots-slide.pdf",
       "video": "https://www.youtube.com/watch?v=cwPaof0kKdM",
       "embed": "https://www.youtube.com/embed/cwPaof0kKdM",
@@ -3053,6 +3074,7 @@
         "url": "https://uist.acm.org/2025/"
       },
       "pdf": "uist-2025-insitutale.pdf",
+      "talk": "https://www.youtube.com/watch?v=8lB6EnVPMeY",
       "video": "https://www.youtube.com/watch?v=Wn-sOu-sK60",
       "embed": "https://www.youtube.com/embed/Wn-sOu-sK60",
       "arxiv": "https://arxiv.org/abs/2507.21411",
@@ -3123,6 +3145,7 @@
       },
       "ieee": "https://ieeexplore.ieee.org/document/10937319/",
       "video": "https://www.youtube.com/watch?v=Z7rgBuI5Xr4",
+      "talk": "https://www.youtube.com/watch?v=QoCZYqYVUcE",
       "embed": "https://www.youtube.com/embed/Z7rgBuI5Xr4",
       "pageCount": 0,
       "slideCount": 0,
@@ -3220,7 +3243,7 @@
         "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
         "url": "https://chi2027.acm.org/"
       },
-      "video": "/static/video/visionclaw.mp4",
+      "video": "/static/video/full/visionclaw.mp4",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -3252,7 +3275,7 @@
         "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
         "url": "https://chi2027.acm.org/"
       },
-      "video": "/static/video/semantic-reality.mp4",
+      "video": "/static/video/full/semantic-reality.mp4",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -3282,7 +3305,7 @@
         "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
         "url": "https://chi2027.acm.org/"
       },
-      "video": "/static/video/spatial-life-of-tropes.mp4",
+      "video": "/static/video/full/spatial-life-of-tropes.mp4",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",
@@ -3314,7 +3337,7 @@
         "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
         "url": "https://chi2027.acm.org/"
       },
-      "video": "/static/video/self-projected-storytelling.mp4",
+      "video": "/static/video/full/self-projected-storytelling.mp4",
       "pageCount": 0,
       "slideCount": 0,
       "dir": "content/output/projects",

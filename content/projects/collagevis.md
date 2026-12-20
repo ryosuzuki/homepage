@@ -15,6 +15,8 @@ conference:
   fullname: The ACM CHI Conference on Human Factors in Computing Systems (CHI 2024)
   url: https://chi2024.acm.org/
 pdf: chi-2024-collagevis.pdf
+talk: https://www.youtube.com/watch?v=O7HOeM7HABE
+video: https://www.youtube.com/watch?v=RvCD7WcbGsA
 pageCount: 0
 slideCount: 0
 ---

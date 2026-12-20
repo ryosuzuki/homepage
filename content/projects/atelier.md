@@ -18,7 +18,7 @@ conference:
   fullname: The ACM CHI Conference on Human Factors in Computing Systems (CHI 2016)
   url: https://chi2016.acm.org/wp/
 pdf: chi-2016-atelier.pdf
-video: https://www.youtube.com/watch?v=tBojZejtFQo
+short-video: https://www.youtube.com/watch?v=tBojZejtFQo
 embed: https://www.youtube.com/embed/tBojZejtFQo
 slide: chi-2016-atelier-slide.pdf
 acm-dl: http://dl.acm.org/citation.cfm?id=2858121

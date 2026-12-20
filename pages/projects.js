@@ -198,22 +198,23 @@ class Projects extends React.Component {
           if (project.external) {
             link = project.external
           }
+          // Keep the title linked to the project. The cover opens YouTube
+          // (including an official teaser if that's the only YouTube cut).
+          const video = [project.video, project['short-video']]
+            .find(url => url && url.includes('youtube.com/watch')) || project.video
+          const label = video === project['short-video'] && video ? '30s video' : 'video'
+          const hasPreview = !project.image && projectsWithLocalVideo.has(project.id)
           return (
             <div className="project ui vertical segment stackable grid" data-id={ project.id } key={project.id}>
               <div className="six wide column">
-                { project.image &&
-                <a href={ link } target="_blank" className="cover-image-container">
-                  <img className="ui rounded images cover-image" src={ `/static/images/${ project.image }` } loading="lazy" />
+                <a href={video || link} target="_blank" rel="noopener noreferrer"
+                   className={hasPreview ? undefined : 'cover-image-container'}
+                   aria-label={video ? `Watch ${project.name} ${label}` : project.name}
+                   title={video ? `Watch ${label}` : project.name}>
+                  {hasPreview ? <LazyProjectVideo id={project.id} /> :
+                    <img className="ui rounded images cover-image" alt={project.name} loading="lazy"
+                         src={project.image ? `/static/images/${project.image}` : `/static/posters/${project.id}.jpg`} />}
                 </a>
-                }
-                { !project.image && projectsWithLocalVideo.has(project.id) &&
-                <LazyProjectVideo id={project.id} />
-                }
-                { !project.image && !projectsWithLocalVideo.has(project.id) &&
-                <a href={ link } target="_blank" className="cover-image-container">
-                  <img className="ui rounded images cover-image" src={`/static/posters/${project.id}.jpg`} loading="lazy" />
-                </a>
-                }
               </div>
               <div className="ten wide column">
                 <a href={ link } target="_blank">

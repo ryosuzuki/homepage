@@ -18,7 +18,7 @@
     "fullname": "ACM CHI Conference on Human Factors in Computing Systems 2027",
     "url": "https://chi2027.acm.org/"
   },
-  "video": "/static/video/visionclaw.mp4",
+  "video": "/static/video/full/visionclaw.mp4",
   "pageCount": 0,
   "slideCount": 0,
   "bodyContent": "# Abstract\n\nSpot a pair of glasses in a shop window and ask, “Can you check the price online and find similar styles?” VisionClaw uses the view from a pair of smart glasses to understand what you mean and act on your request. We studied how people delegate and manage tasks with VisionClaw in the lab and in everyday life.",

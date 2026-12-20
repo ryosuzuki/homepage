@@ -21,6 +21,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2019)
   url: http://uist.acm.org/uist2019
 pdf: uist-2019-shapebots.pdf
+talk: https://www.youtube.com/watch?v=2QCEZ7Okzyw
 slide: uist-2019-shapebots-slide.pdf
 video: https://www.youtube.com/watch?v=cwPaof0kKdM
 embed: https://www.youtube.com/embed/cwPaof0kKdM

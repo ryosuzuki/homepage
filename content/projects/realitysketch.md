@@ -20,6 +20,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2020) - Honorable Mention Award
   url: https://uist.acm.org/uist2020/
 pdf: uist-2020-realitysketch.pdf
+talk: https://www.youtube.com/watch?v=o4WCgwbNYwo
 video: https://www.youtube.com/watch?v=L0p-BNU9rXU
 embed: https://www.youtube.com/embed/L0p-BNU9rXU
 arxiv: https://arxiv.org/abs/2008.08688

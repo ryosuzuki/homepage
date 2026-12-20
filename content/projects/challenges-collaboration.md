@@ -41,6 +41,7 @@ conference:
   fullname: ACM CHI Conference on Human Factors in Computing Systems 2026
   url: https://chi2026.acm.org/
 pdf: chi-2026-collaboration-challenges.pdf
+video: https://www.youtube.com/watch?v=TLmPwZgnmms
 arxiv: https://arxiv.org/abs/2603.05871
 acm-dl: https://doi.org/10.1145/3772318.3791117
 doi: https://doi.org/10.1145/3772318.3791117

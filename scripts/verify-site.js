@@ -43,6 +43,15 @@ async function main() {
       throw new Error(`${id}: publication year ${publicationYear} appears after ${previousPublicationYear}`)
     }
     previousPublicationYear = publicationYear
+    if (project.video && project.video.startsWith('/static/video/')) {
+      const full = `/static/video/full/${id}.mp4`
+      if (project.video !== full || !fs.existsSync(path.join(root, full))) {
+        throw new Error(`${id}: local Video must link to the full video, not the muted preview`)
+      }
+    }
+    if (project['short-video'] && project['short-video'] === project.video) {
+      throw new Error(`${id}: do not label the teaser as the full video`)
+    }
     if (!fs.existsSync(path.join(root, `static/posters/${id}.jpg`)) && !project.image) {
       throw new Error(`${id}: missing poster`)
     }

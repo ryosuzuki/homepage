@@ -116,7 +116,11 @@ class Project extends React.Component {
             </p>
             <br/>
 
-            { /* <h1 style={{ display: project.embed ? 'block' : 'none' }}>Video Preview</h1> */ }
+            { project.video && project.video.startsWith('/static/video/full/') &&
+              <video controls playsInline preload="none" width="100%"
+                     aria-label={project.title} poster={`/static/posters/${project.id}.jpg`}
+                     src={project.video} />
+            }
             { project.embed &&
             <div className="video-container">
               <iframe

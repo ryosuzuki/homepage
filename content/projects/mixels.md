@@ -19,6 +19,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2022)
   url: http://uist.acm.org/uist2022
 external: https://hcie.csail.mit.edu/research/mixels/mixels.html
+video: https://www.youtube.com/watch?v=6SvFCQkVFtw
 doi: https://doi.org/10.1145/3526113.3545698
 acm-dl: https://dl.acm.org/doi/10.1145/3526113.3545698
 ---

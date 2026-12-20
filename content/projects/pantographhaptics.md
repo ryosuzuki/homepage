@@ -19,6 +19,7 @@ conference:
   url: https://ieeexplore.ieee.org/document/10937319/
 ieee: https://ieeexplore.ieee.org/document/10937319/
 video: https://www.youtube.com/watch?v=Z7rgBuI5Xr4
+talk: https://www.youtube.com/watch?v=QoCZYqYVUcE
 embed: https://www.youtube.com/embed/Z7rgBuI5Xr4
 pageCount: 0
 slideCount: 0

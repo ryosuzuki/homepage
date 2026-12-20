@@ -17,6 +17,7 @@ conference:
   fullname: ACM Symposium on User Interface Software and Technology 2026
   url: https://uist.acm.org/2026/
 pdf: arxiv-2026-cinemaworld.pdf
+talk: https://www.youtube.com/watch?v=Xh58BJ1Cze4
 arxiv: https://arxiv.org/abs/2603.08060
 video: https://www.youtube.com/watch?v=hpujArzf9Dw
 pageCount: 0

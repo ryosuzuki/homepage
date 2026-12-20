@@ -16,7 +16,7 @@ conference:
   name: CHI 2027
   fullname: ACM CHI Conference on Human Factors in Computing Systems 2027
   url: https://chi2027.acm.org/
-video: /static/video/visionclaw.mp4
+video: /static/video/full/visionclaw.mp4
 pageCount: 0
 slideCount: 0
 ---

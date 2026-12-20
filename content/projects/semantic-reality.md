@@ -19,7 +19,7 @@ conference:
   name: CHI 2027
   fullname: ACM CHI Conference on Human Factors in Computing Systems 2027
   url: https://chi2027.acm.org/
-video: /static/video/semantic-reality.mp4
+video: /static/video/full/semantic-reality.mp4
 pageCount: 0
 slideCount: 0
 ---

@@ -19,6 +19,7 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2021)
   url: http://uist.acm.org/uist2021
 pdf: uist-2021-hapticbots.pdf
+talk: https://www.youtube.com/watch?v=cFq5JNtXSKo
 slide: uist-2021-hapticbots-slide.pdf
 acm-dl: https://doi.org/10.1145/3472749.3474821
 video: https://www.youtube.com/watch?v=s5NVJMYhfjk

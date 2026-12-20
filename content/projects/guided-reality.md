@@ -17,7 +17,8 @@ conference:
   fullname: The ACM Symposium on User Interface Software and Technology (UIST 2025)
   url: https://uist.acm.org/2025/
 pdf: uist-2025-guided-reality.pdf
-video: https://www.youtube.com/watch?v=-2JnwxWvZkY
+short-video: https://www.youtube.com/watch?v=-2JnwxWvZkY
+video: https://www.youtube.com/watch?v=n6jMzQ6Z2Ic
 arxiv: https://arxiv.org/abs/2508.03547
 acm-dl: https://dl.acm.org/doi/10.1145/3746059.3747784
 pageCount: 0
